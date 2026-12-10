@@ -57,11 +57,103 @@ cat note.txt
 
 ---
 
+## Procurar arquivos
+
+### `find`
+
+**Funcao:** Serve para pocurar arquivos
+
+**Exemplo:**
+```bash
+find ~ -name "arquivo.txt"
+```
+
+- ~ — inicia a busca no diretório pessoal.
+ 
+- -name — procura pelo nome exato informado.
+
+## Informações do usuário e sistema
+
+### `whoami`
+
+**Função:** Exibir o nome do usuário atualmente conectado.
+
+**Exemplo:**
+```bash
+whoami
+```
+
+### `uname`
+
+**Função:** Exibir o nome do kernel do sistema operacional.
+
+**Exemplo:**
+```bash
+uname
+```
+
+### `uname -a`
+
+**Função:** Exibir todas as informações disponíveis sobre o sistema, incluindo versão do kernel e arquitetura.
+
+**Exemplo:**
+```bash
+uname -a
+```
+
+**Parâmetros:**
+- `-a`: exibe todas as informações disponíveis.
+
+---
+
+## Informações de armazenamento
+
+### `df -h`
+
+**Função:** Exibir o espaço disponível e utilizado nos sistemas de arquivos.
+
+**Exemplo:**
+```bash
+df -h
+```
+
+**Parâmetros:**
+- `df`: exibe informações sobre o espaço em disco.
+- `-h`: apresenta os valores em formato legível (KB, MB, GB).
+
+---
+
+## Diretórios importantes do Linux
+
+### `/etc`
+
+**Função:** Diretório que armazena arquivos de configuração do sistema e de serviços.
+
+**Exemplos:**
+```bash
+/etc/passwd
+/etc/hostname
+/etc/hosts
+```
+
+- `/etc/passwd`: contém informações sobre as contas de usuários.
+- `/etc/hostname`: armazena o nome da máquina.
+- `/etc/hosts`: permite associar nomes de host a endereços IP.
+
+---
+
+
 ## Resumo rápido
 
 | Comando | Função |
 |---|---|
-| `pwd` | Ver o caminho atual |
-| `cd` | Mudar de diretório |
-| `ls` | Listar arquivos e pastas |
-| `cat` | Ler conteúdo de arquivos |
+| `pwd` | Exibir o diretório atual |
+| `cd` | Navegar entre diretórios |
+| `cd ..` | Voltar um diretório |
+| `ls` | Listar arquivos e diretórios |
+| `cat` | Exibir conteúdo de arquivos |
+| `find` | Procurar arquivos e diretórios |
+| `whoami` | Exibir o usuário atual |
+| `uname` | Exibir o nome do kernel |
+| `uname -a` | Exibir informações completas do sistema |
+| `df -h` | Exibir espaço em disco em formato legível |
